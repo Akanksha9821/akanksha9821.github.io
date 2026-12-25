@@ -4,7 +4,7 @@
 const email = "akanksha20628@gmail.com";
 const github = "https://github.com/Akanksha9821";
 // Put a portrait in this folder and change the empty quotes to "photo.jpg".
-const photo = "";
+const photo = "photo.jpg";
 const about = [
   "I’m Akanksha, an electronics and communication engineering student at GITAM in Visakhapatnam. I like working on both sides of a robot, from the circuits that power it to the control algorithms that decide how it moves.",
   "One of my favourite builds was Sea Perch, a little underwater robot I could steer over Wi-Fi. These days I’m working on a mining rover and exploring how a mobile robot can move around people. I’d love to bring that interest in human interaction into assistive robotics.",
