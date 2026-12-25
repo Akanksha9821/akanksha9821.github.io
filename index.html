@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Akanksha</title>
+    <meta
+      name="description"
+      content="Akanksha's robotics portfolio. Haptics, teleoperation, robot control, sensing and embedded systems."
+    />
+    <script src="content.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <header>
+      <a class="brand" href="#top" aria-label="Akanksha, home"
+        ><svg
+          viewBox="0 0 50 44"
+          fill="none"
+          stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M25 2 47 40H3Z M25 14 39 40 M11 40 25 14 M17 30H33"/>
+        </svg>
+        <span>AKANKSHA</span>
+      </a>
+      <nav>
+        <a href="#about">About</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <svg class="geometry" viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+        <h1>Akanksha</h1>
+        <p class="bio" id="bio"></p>
+        <p class="edu" id="edu"></p>
+        <div class="links">
+          <a class="primary" href="#projects">View projects ↓</a>
+          <a class="external" id="github">GitHub</a><a class="email">Email</a>
+        </div>
+      </section>
+      <section id="about">
+        <div class="portrait">
+          <span aria-hidden="true">A</span>
+          <img id="portrait" hidden alt="Akanksha" />
+        </div>
+        <div>
+          <span class="mark">01 / Profile</span>
+          <h2>About me</h2>
+          <div id="story"></div>
+          <a class="external" href="#experience">My experience</a>
+        </div>
+      </section>
+      <section id="projects">
+        <span class="mark">02 / Work</span>
+        <div class="bar">
+          <h2>Projects</h2>
+          <div class="filters" aria-label="Filter projects"></div>
+        </div>
+        <div id="work" aria-live="polite"></div>
+      </section>
+      <section id="experience">
+        <span class="mark">03 / Background</span>
+        <div class="bar"><h2>Experience</h2></div>
+        <div id="jobs"></div>
+      </section>
+      <section id="contact">
+        <p class="eyebrow">Get in touch</p>
+        <a class="email" id="address"></a>
+      </section>
+    </main>
+    <footer>
+      <span>Akanksha</span
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
